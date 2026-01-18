@@ -1,0 +1,25 @@
+# ---------------- Python --------------- 
+
+__pycache__/
+
+# ---------------  Virtual environments --------------- 
+
+envs/
+.venv/
+venv/
+
+# --------------- Jupyter --------------- 
+
+.ipynb_checkpoints/
+
+# --------------- Data & results --------------- 
+
+data/*
+results/*
+!results/.gitkeep
+
+# --------------- Plots / figures --------------- 
+
+*.png
+*.pdf
+*.svg
