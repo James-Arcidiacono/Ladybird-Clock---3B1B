@@ -57,8 +57,9 @@ class Algo:
 
         time_start = time.time()
 
+        arr = np.full(n_ladybirds, 12)
         step = self.determine_positon(np.full(n_ladybirds, 12))
-        arr = step[np.newaxis, :]
+        arr = np.vstack((arr, step))
 
         completed_runs = np.zeros(n_ladybirds, dtype=bool)
         step_counter = 1
